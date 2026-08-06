@@ -9,7 +9,6 @@ Automatically audits any website across three dimensions of modern search visibi
 ---
 
 ## How to use
-https://www.morsecodetranslater.com/
 Once installed, just give Claude a URL and ask about search performance:
 
 > "Can you audit burningstickcreative.com for SEO?"
